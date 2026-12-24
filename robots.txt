@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vhtgippk.github.io/proxy-stack-guide-266/sitemap.xml
